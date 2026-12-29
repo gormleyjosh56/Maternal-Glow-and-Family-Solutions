@@ -1,2 +1,13 @@
 # Maternal-Glow-and-Family-Solutions
-Custom web application built with HTML and PHP for a real-world client as part of a university course project. Designed to meet client specifications with dynamic server-side functionality and a clean, user-friendly interface.
+
+**Live website:** [maternalglowandfamilysolutions.org](https://maternalglowandfamilysolutions.org/)
+
+Single-file website for Maternal Glow and Family Solutions. The complete site, including its styles, scripts, and embedded assets, is in [`index.html`](./index.html).
+
+To preview it, open `index.html` in a browser or run a local server from the repository root:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then visit <http://localhost:8000>.
